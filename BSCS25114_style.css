@@ -1,0 +1,112 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: o;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	line-height: 1.6;
+	color: #333;
+}
+
+.navbar {
+	background-color:green;
+	padding: 15px 40px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	position: sticky;
+	top: 0;
+	box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+	font-size: 24px;
+	font-weight: bold;
+	color: black;
+}
+
+
+.navbar a {
+	text-decoration: none;
+	color: white;
+	font-weight: bold;
+}
+
+.navbar a:hover {
+	color: #0077cc;
+}
+
+.mybg {
+	background:url('garden4.png');
+	height: 664px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.mybg h2 {
+	color: white;
+	font-size: 3rem;
+	background: rgba(0, 0, 0, 0.5);
+	padding: 20px 40px;
+	border-radius: 8px;
+}
+
+.products {
+	background: url("chairs4.png");
+	height: 416px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+}
+
+.products h3 {
+	font-size: 2.5rem;
+	margin-bottom: 20px;
+}
+
+.btn {
+	background: white;
+	color: #0077cc;
+	padding: 10px 20px;
+	border-radius: 5px;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+.btn:hover {
+	background: #0077cc;
+	color: white;
+}
+
+.footer {
+	background-color:green;
+	color: white;
+	text-align: center;
+	padding: 20px;
+}
+
+.product {
+	margin-top: 20px;  
+	margin-left: 20px;
+
+	background-color: rgb(107,230,89);
+	padding: 20px;
+	margin: 2px 0;
+	border-radius: 8px;
+}
+
+img {
+
+	border: 5px solid black;
+}
+
+button {
+	background-color: white;
+ 	color: black;
+	border: 2px solid black;
+}
